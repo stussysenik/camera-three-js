@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Atelier viewer — interface mock</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f5f3; color: #171719; font: 12px/1.35 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+  .shell { display: grid; grid-template-columns: 60% 30%; justify-content: space-between; min-height: 100vh; }
+  .stage { border-right: 1px solid #dededc; padding: 8px; }
+  .top { display: flex; justify-content: space-between; min-height: 24px; border-bottom: 1px solid #dededc; font-size: 11px; letter-spacing: .1em; color: #707075; }
+  .top b { color: #171719; letter-spacing: .18em; }
+  .canvas { margin-top: 8px; height: 70vh; border: 1px solid #dededc; background: radial-gradient(circle at 50% 38%, #fdfdfc, #e9e9e6); display: grid; place-items: center; }
+  .canvas img { width: 68%; mix-blend-mode: multiply; opacity: .85; }
+  .nav { display: flex; gap: 8px; margin-top: 8px; border-top: 1px solid #dededc; padding-top: 6px; }
+  .nav span { min-height: 24px; display: inline-flex; align-items: center; font-size: 11px; color: #707075; letter-spacing: .06em; }
+  .nav span:first-child { color: #171719; border-bottom: 2px solid #a88038; }
+  .rail { padding: 40px 0; }
+  .rail h1 { font-size: 24px; font-weight: 500; margin: 8px 0; }
+  .rail p { color: #5c5c60; max-width: 34ch; }
+  .label { font-size: 10px; letter-spacing: .14em; color: #707075; border-bottom: 1px solid #dededc; min-height: 24px; display: flex; align-items: center; }
+  .row { min-height: 24px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #dededc; }
+  .row em { color: #a88038; font-style: normal; }
+  .index { font-size: 10px; letter-spacing: .18em; color: #a88038; }
+</style>
+</head>
+<body>
+  <div class="shell">
+    <div class="stage">
+      <div class="top"><b>ATELIER</b><span>READY</span></div>
+      <div class="canvas"><img src="../2026-11-29-rangefinder-luxe/render.png" alt="Camera study" /></div>
+      <div class="nav"><span>01 Rangefinder No. 01</span><span>02 Leather and metal</span><span>03 Five parts</span><span>04 The optic</span><span>05 Enquire</span></div>
+    </div>
+    <div class="rail">
+      <span class="index">01</span><h1>Rangefinder No. 01</h1>
+      <p>Drag to turn the instrument. Scroll to move through the study.</p>
+      <div class="label">PARTS · 5</div>
+      <div class="row"><span>Body</span><span>·</span></div>
+      <div class="row"><span>Lens barrel</span><span>·</span></div>
+      <div class="row"><span>Optic</span><span>·</span></div>
+      <div class="row"><span>Strap</span><span>·</span></div>
+      <div class="row"><span>Accent ring</span><span>·</span></div>
+      <div class="label">FINISH</div>
+      <div class="row"><span>Obsidian</span><em>ON</em></div>
+      <div class="row"><span>Platinum</span><span>·</span></div>
+      <div class="label">ASSEMBLY</div>
+      <div class="row"><span>EXPLODE</span><span>·</span></div>
+      <div class="row"><span>RESET</span><span>·</span></div>
+    </div>
+  </div>
+</body>
+</html>

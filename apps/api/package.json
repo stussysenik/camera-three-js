@@ -1,0 +1,25 @@
+{
+  "name": "@atelier/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "esbuild src/index.ts --bundle --platform=node --format=esm --outfile=dist/index.js --packages=external",
+    "start": "node dist/index.js",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@atelier/contracts": "workspace:*",
+    "@hono/node-server": "^1.19.9",
+    "hono": "^4.13.23"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "esbuild": "^0.27.0",
+    "tsx": "^4.20.3",
+    "typescript": "^5.9.3",
+    "vitest": "5.1.2"
+  }
+}

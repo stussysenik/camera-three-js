@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Atelier",
+    "slug": "atelier-viewer",
+    "version": "0.1.0",
+    "scheme": "atelier",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "sdkVersion": "58.0.0",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "studio.atelier.viewer"
+    },
+    "android": {
+      "package": "studio.atelier.viewer"
+    },
+    "plugins": ["expo-router"]
+  }
+}

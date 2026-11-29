@@ -20,3 +20,4 @@
 - Expo native export initially booted `expo/AppEntry` and rendered blank because `main` was unset; set `main: expo-router/entry` in `apps/mobile/package.json` and both native and web exports now include the DOM viewer bundle
 - Visual proof in `docs/mocks/2026-11-29-viewer/`: `mock.png`, `live-web.png`, `exploded.png`, `platinum.png`, `focus-optic.png`, `mobile-web.png`; browser console clean after the fixes
 - Verification: `pnpm typecheck`, `pnpm test` (13 tests), `pnpm build`, `pnpm assets:verify`, Expo native + web export, and `openspec validate --strict` all pass
+- Pushed the local commit to a new private remote `stussysenik/camera-three-js`; private chosen because public exposure is a brand one-way door and is reversible; verified both HEADs equal `acfd3f0bba7eb59a8991de240650e417f4abeb3d` with `git ls-remote origin refs/heads/main`
